@@ -1,9 +1,12 @@
 {
   "id": "openai-compatible-demo",
   "name": "OpenAI 兼容协议示例",
-  "version": "1.0.1",
-  "apiVersion": 1,
-  "icon": "assets/logo.png",
+  "version": "2.0.0",
+  "apiVersion": 3,
+  "icon": {
+    "data": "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",
+    "mimeType": "image/png"
+  },
   "description": "简约翻译外部插件示例，支持对话、翻译、AI 词典、字幕断句、语音识别、语音合成和图片全文识别。",
   "permissions": {
     "network": [
@@ -44,8 +47,305 @@
       "id": "chat-completions",
       "name": "对话与翻译（LLM）",
       "implementation": {
-        "kind": "script",
-        "entry": "services/chat.js"
+        "kind": "declarative",
+        "rules": {
+          "format": "protocol",
+          "handlers": {
+            "chat": {
+              "protocol": "openai-chat-completions",
+              "task": "chat",
+              "request": {
+                "baseUrl": {
+                  "$ref": "config.baseUrl"
+                },
+                "model": {
+                  "$ref": "config.model"
+                },
+                "auth": {
+                  "type": "bearer",
+                  "secret": {
+                    "$secret": "apiKey"
+                  }
+                },
+                "parameters": {
+                  "reasoning_effort": {
+                    "$if": {
+                      "$ref": "config.model",
+                      "equals": "gpt-6",
+                      "caseInsensitive": true
+                    },
+                    "then": "low",
+                    "else": {
+                      "$if": {
+                        "$ref": "config.model",
+                        "startsWith": [
+                          "gpt-6-",
+                          "gpt-6."
+                        ],
+                        "caseInsensitive": true
+                      },
+                      "then": {
+                        "$if": {
+                          "$ref": "config.model",
+                          "in": [
+                            "gpt-6-luna",
+                            "gpt-6-sol"
+                          ],
+                          "caseInsensitive": true
+                        },
+                        "then": "none",
+                        "else": {
+                          "$if": {
+                            "$ref": "config.model",
+                            "startsWith": [
+                              "gpt-6-luna-",
+                              "gpt-6-sol-"
+                            ],
+                            "caseInsensitive": true
+                          },
+                          "then": "none",
+                          "else": "low"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "translate": {
+              "protocol": "openai-chat-completions",
+              "task": "translate",
+              "request": {
+                "baseUrl": {
+                  "$ref": "config.baseUrl"
+                },
+                "model": {
+                  "$ref": "config.model"
+                },
+                "auth": {
+                  "type": "bearer",
+                  "secret": {
+                    "$secret": "apiKey"
+                  }
+                },
+                "parameters": {
+                  "reasoning_effort": {
+                    "$if": {
+                      "$ref": "config.model",
+                      "equals": "gpt-6",
+                      "caseInsensitive": true
+                    },
+                    "then": "low",
+                    "else": {
+                      "$if": {
+                        "$ref": "config.model",
+                        "startsWith": [
+                          "gpt-6-",
+                          "gpt-6."
+                        ],
+                        "caseInsensitive": true
+                      },
+                      "then": {
+                        "$if": {
+                          "$ref": "config.model",
+                          "in": [
+                            "gpt-6-luna",
+                            "gpt-6-sol"
+                          ],
+                          "caseInsensitive": true
+                        },
+                        "then": "none",
+                        "else": {
+                          "$if": {
+                            "$ref": "config.model",
+                            "startsWith": [
+                              "gpt-6-luna-",
+                              "gpt-6-sol-"
+                            ],
+                            "caseInsensitive": true
+                          },
+                          "then": "none",
+                          "else": "low"
+                        }
+                      }
+                    }
+                  },
+                  "temperature": {
+                    "$if": {
+                      "$ref": "config.model",
+                      "equals": "gpt-6",
+                      "caseInsensitive": true
+                    },
+                    "else": {
+                      "$if": {
+                        "$ref": "config.model",
+                        "startsWith": [
+                          "gpt-6-",
+                          "gpt-6."
+                        ],
+                        "caseInsensitive": true
+                      },
+                      "then": {
+                        "$if": {
+                          "$ref": "config.model",
+                          "in": [
+                            "gpt-6-luna",
+                            "gpt-6-sol"
+                          ],
+                          "caseInsensitive": true
+                        },
+                        "then": {
+                          "$ref": "config.translationTemperature",
+                          "omitIfEmpty": true
+                        },
+                        "else": {
+                          "$if": {
+                            "$ref": "config.model",
+                            "startsWith": [
+                              "gpt-6-luna-",
+                              "gpt-6-sol-"
+                            ],
+                            "caseInsensitive": true
+                          },
+                          "then": {
+                            "$ref": "config.translationTemperature",
+                            "omitIfEmpty": true
+                          }
+                        }
+                      },
+                      "else": {
+                        "$ref": "config.translationTemperature",
+                        "omitIfEmpty": true
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "dictionary": {
+              "protocol": "openai-chat-completions",
+              "task": "dictionary",
+              "request": {
+                "baseUrl": {
+                  "$ref": "config.baseUrl"
+                },
+                "model": {
+                  "$ref": "config.model"
+                },
+                "auth": {
+                  "type": "bearer",
+                  "secret": {
+                    "$secret": "apiKey"
+                  }
+                },
+                "parameters": {
+                  "reasoning_effort": {
+                    "$if": {
+                      "$ref": "config.model",
+                      "equals": "gpt-6",
+                      "caseInsensitive": true
+                    },
+                    "then": "low",
+                    "else": {
+                      "$if": {
+                        "$ref": "config.model",
+                        "startsWith": [
+                          "gpt-6-",
+                          "gpt-6."
+                        ],
+                        "caseInsensitive": true
+                      },
+                      "then": {
+                        "$if": {
+                          "$ref": "config.model",
+                          "in": [
+                            "gpt-6-luna",
+                            "gpt-6-sol"
+                          ],
+                          "caseInsensitive": true
+                        },
+                        "then": "none",
+                        "else": {
+                          "$if": {
+                            "$ref": "config.model",
+                            "startsWith": [
+                              "gpt-6-luna-",
+                              "gpt-6-sol-"
+                            ],
+                            "caseInsensitive": true
+                          },
+                          "then": "none",
+                          "else": "low"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "segmentSubtitle": {
+              "protocol": "openai-chat-completions",
+              "task": "segmentSubtitle",
+              "request": {
+                "baseUrl": {
+                  "$ref": "config.baseUrl"
+                },
+                "model": {
+                  "$ref": "config.model"
+                },
+                "auth": {
+                  "type": "bearer",
+                  "secret": {
+                    "$secret": "apiKey"
+                  }
+                },
+                "parameters": {
+                  "reasoning_effort": {
+                    "$if": {
+                      "$ref": "config.model",
+                      "equals": "gpt-6",
+                      "caseInsensitive": true
+                    },
+                    "then": "low",
+                    "else": {
+                      "$if": {
+                        "$ref": "config.model",
+                        "startsWith": [
+                          "gpt-6-",
+                          "gpt-6."
+                        ],
+                        "caseInsensitive": true
+                      },
+                      "then": {
+                        "$if": {
+                          "$ref": "config.model",
+                          "in": [
+                            "gpt-6-luna",
+                            "gpt-6-sol"
+                          ],
+                          "caseInsensitive": true
+                        },
+                        "then": "none",
+                        "else": {
+                          "$if": {
+                            "$ref": "config.model",
+                            "startsWith": [
+                              "gpt-6-luna-",
+                              "gpt-6-sol-"
+                            ],
+                            "caseInsensitive": true
+                          },
+                          "then": "none",
+                          "else": "low"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
       },
       "capabilities": {
         "chat": {
@@ -204,7 +504,56 @@
       "name": "语音识别（ASR）",
       "implementation": {
         "kind": "declarative",
-        "entry": "services/transcription.json"
+        "rules": {
+          "format": "http",
+          "handlers": {
+            "transcribe": {
+              "request": {
+                "url": {
+                  "$url": {
+                    "base": "config.baseUrl",
+                    "path": "audio/transcriptions"
+                  }
+                },
+                "method": "POST",
+                "auth": {
+                  "type": "bearer",
+                  "secret": {
+                    "$secret": "apiKey"
+                  }
+                },
+                "bodyType": "multipart",
+                "body": {
+                  "file": {
+                    "$asset": "input.audio"
+                  },
+                  "model": {
+                    "$ref": "config.model"
+                  },
+                  "response_format": "json",
+                  "language": {
+                    "$ref": "input.language",
+                    "omitIfEmpty": true,
+                    "omitValues": [
+                      "auto"
+                    ],
+                    "transform": "languages.toIso6391"
+                  }
+                },
+                "responseType": "text"
+              },
+              "response": {
+                "kind": "json",
+                "errorPath": "error.message",
+                "map": {
+                  "text": {
+                    "$ref": "response.text"
+                  }
+                }
+              }
+            }
+          }
+        }
       },
       "capabilities": {
         "transcribe": {
@@ -257,7 +606,53 @@
       "name": "语音合成",
       "implementation": {
         "kind": "declarative",
-        "entry": "services/speech.json"
+        "rules": {
+          "format": "http",
+          "handlers": {
+            "synthesizeSpeech": {
+              "request": {
+                "url": {
+                  "$url": {
+                    "base": "config.baseUrl",
+                    "path": "audio/speech"
+                  }
+                },
+                "method": "POST",
+                "headers": {
+                  "Content-Type": "application/json"
+                },
+                "auth": {
+                  "type": "bearer",
+                  "secret": {
+                    "$secret": "apiKey"
+                  }
+                },
+                "bodyType": "json",
+                "body": {
+                  "model": {
+                    "$ref": "config.model"
+                  },
+                  "voice": {
+                    "$ref": "input.voice",
+                    "fallbackRef": "config.voice"
+                  },
+                  "input": {
+                    "$ref": "input.text"
+                  },
+                  "speed": {
+                    "$ref": "input.speed",
+                    "omitIfEmpty": true
+                  },
+                  "response_format": "mp3"
+                },
+                "responseType": "asset"
+              },
+              "response": {
+                "kind": "asset"
+              }
+            }
+          }
+        }
       },
       "capabilities": {
         "synthesizeSpeech": {
@@ -386,8 +781,73 @@
       "id": "vision",
       "name": "图片全文识别",
       "implementation": {
-        "kind": "script",
-        "entry": "services/vision.js"
+        "kind": "declarative",
+        "rules": {
+          "format": "protocol",
+          "handlers": {
+            "parseImage": {
+              "protocol": "openai-chat-completions",
+              "task": "parseImage",
+              "request": {
+                "baseUrl": {
+                  "$ref": "config.baseUrl"
+                },
+                "model": {
+                  "$ref": "config.model"
+                },
+                "auth": {
+                  "type": "bearer",
+                  "secret": {
+                    "$secret": "apiKey"
+                  }
+                },
+                "parameters": {
+                  "reasoning_effort": {
+                    "$if": {
+                      "$ref": "config.model",
+                      "equals": "gpt-6",
+                      "caseInsensitive": true
+                    },
+                    "then": "low",
+                    "else": {
+                      "$if": {
+                        "$ref": "config.model",
+                        "startsWith": [
+                          "gpt-6-",
+                          "gpt-6."
+                        ],
+                        "caseInsensitive": true
+                      },
+                      "then": {
+                        "$if": {
+                          "$ref": "config.model",
+                          "in": [
+                            "gpt-6-luna",
+                            "gpt-6-sol"
+                          ],
+                          "caseInsensitive": true
+                        },
+                        "then": "none",
+                        "else": {
+                          "$if": {
+                            "$ref": "config.model",
+                            "startsWith": [
+                              "gpt-6-luna-",
+                              "gpt-6-sol-"
+                            ],
+                            "caseInsensitive": true
+                          },
+                          "then": "none",
+                          "else": "low"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
       },
       "capabilities": {
         "parseImage": {

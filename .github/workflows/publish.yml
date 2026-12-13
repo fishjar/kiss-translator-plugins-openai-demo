@@ -1,4 +1,4 @@
-name: Validate and publish plugin ZIP
+name: Validate and publish plugin JSON
 on:
   push:
     branches: [main]
@@ -7,29 +7,31 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: plugin-zip-${{ github.ref }}
+  group: plugin-json-${{ github.ref }}
   cancel-in-progress: false
 jobs:
   package:
     runs-on: ubuntu-latest
     outputs:
-      version: ${{ steps.zip.outputs.version }}
+      id: ${{ steps.json.outputs.id }}
+      version: ${{ steps.json.outputs.version }}
+      filename: ${{ steps.json.outputs.filename }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
-      - run: npm ci
-      - name: Build the plugin ZIP
-        id: zip
-        run: |
-          version=$(node scripts/package-plugin.cjs "$RUNNER_TEMP")
-          echo "version=$version" >> "$GITHUB_OUTPUT"
+      - name: Check release script syntax
+        run: node --check scripts/publish-release.cjs
+      - name: Run standalone packager validation tests
+        run: node --test tests/package-plugin.test.cjs
+      - name: Validate and build declarative plugin JSON
+        id: json
+        run: node scripts/package-plugin.cjs "$RUNNER_TEMP"
       - uses: actions/upload-artifact@v4
         with:
-          name: openai-compatible-demo-${{ steps.zip.outputs.version }}
-          path: ${{ runner.temp }}/openai-compatible-demo-${{ steps.zip.outputs.version }}.zip
+          name: ${{ steps.json.outputs.id }}-${{ steps.json.outputs.version }}
+          path: ${{ runner.temp }}/${{ steps.json.outputs.filename }}
           if-no-files-found: error
 
   publish:
@@ -45,17 +47,22 @@ jobs:
           node-version: 22
       - uses: actions/download-artifact@v4
         with:
-          name: openai-compatible-demo-${{ needs.package.outputs.version }}
+          name: ${{ needs.package.outputs.id }}-${{ needs.package.outputs.version }}
           path: ${{ runner.temp }}
-      - name: Publish the plugin ZIP to GitHub Releases
+      - name: Publish the plugin JSON to GitHub Releases
         env:
           GH_TOKEN: ${{ github.token }}
           PLUGIN_VERSION: ${{ needs.package.outputs.version }}
+          PLUGIN_FILENAME: ${{ needs.package.outputs.filename }}
         run: |
           node <<'NODE'
           const { join } = require("node:path");
           const { publishReleases } = require("./scripts/publish-release.cjs");
-          const { PLUGIN_VERSION: version, RUNNER_TEMP: temp } = process.env;
-          const file = join(temp, `openai-compatible-demo-${version}.zip`);
+          const {
+            PLUGIN_VERSION: version,
+            PLUGIN_FILENAME: filename,
+            RUNNER_TEMP: temp,
+          } = process.env;
+          const file = join(temp, filename);
           publishReleases([{ tag: `v${version}`, file }], { latest: true });
           NODE
